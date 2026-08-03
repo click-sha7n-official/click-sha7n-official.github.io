@@ -21,7 +21,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- مكتبة الاحتفالات وضرب الصواريخ والورق المتطاير (Confetti) المعتمدة عالمياً -->
+    <!-- مكتبة الاحتفالات وضرب الصواريخ والورق المتطاير (Confetti) -->
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
     
     <script>
@@ -74,23 +74,12 @@
 </head>
 <body class="text-white min-h-screen flex flex-col justify-between selection:bg-clickred-500 selection:text-white">
 
-    <!-- بنر الذكرى السنوية الفخم في أعلى واجهة العرض (بديل لوضع التصوير القديم) -->
-    <div id="anniversaryHeader" class="w-full bg-gradient-to-r from-amber-500/20 via-emerald-600/25 to-amber-500/20 border-b border-amber-500/30 py-4 px-4 text-center backdrop-blur-md sticky top-0 z-50 shadow-2xl relative overflow-hidden group">
-        <div class="absolute -inset-1 bg-gradient-to-r from-amber-500 to-emerald-500 rounded-b-3xl blur opacity-10 group-hover:opacity-20 transition duration-1000"></div>
-        <h2 class="font-tajawal font-black text-xl sm:text-2xl bg-gradient-to-r from-amber-300 via-white to-amber-300 bg-clip-text text-transparent drop-shadow flex items-center justify-center gap-3">
-            <span>✨ بمناسبة الذكرى السنوية الأولى لـ كليك شحن 🎉</span>
-        </h2>
-        <p class="text-xs sm:text-sm text-amber-100/90 font-medium mt-1 font-cairo tracking-wide">
-            نحتفل معكم بمرور عام من الثقة، السرعة، والتوفير الحقيقي! شكراً لكونكم جزءاً من نجاحنا ❤️
-        </p>
-    </div>
-
     <!-- محتوى الصفحة الرئيسي -->
     <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-8">
         
         <!-- قسم الهوية واللوجو المدمج -->
         <div class="text-center mb-8 flex flex-col items-center">
-            <!-- اللوجو الأساسي الأنيق والنابض برروح العلامة التجارية الحمراء -->
+            <!-- اللوجو الأساسي الأنيق والنابض بروح العلامة التجارية الحمراء -->
             <div class="bg-gradient-to-r from-red-700 to-red-600 p-6 rounded-3xl shadow-2xl mb-4 border border-white/20 relative group hover:scale-105 transition-all duration-300">
                 <div class="absolute -inset-1 bg-red-500 rounded-3xl blur opacity-25 group-hover:opacity-50 transition duration-300"></div>
                 <h1 class="font-tajawal font-black text-3xl sm:text-4xl text-white tracking-wider drop-shadow-md">كليك شحن</h1>
@@ -103,6 +92,17 @@
                     ⚡ وفر أكتر من نص تمن باقتك وجدد بضغطة واحدة من موبايلك!
                 </p>
                 <p class="text-xs text-emerald-500/80 mt-1 font-cairo">باقات اتصالات مصر الأصلية بأقوى توفير وسرعة تفعيل</p>
+            </div>
+
+            <!-- بنر الذكرى السنوية الفخم والعريض في منتصف واجهة العرض -->
+            <div class="w-full max-w-2xl bg-gradient-to-r from-amber-500/15 via-emerald-600/20 to-amber-500/15 border border-amber-500/30 rounded-3xl py-6 px-8 text-center backdrop-blur-md mt-6 shadow-2xl relative overflow-hidden group animate-in fade-in duration-700">
+                <div class="absolute -inset-1 bg-gradient-to-r from-amber-500 to-emerald-500 rounded-3xl blur opacity-10 group-hover:opacity-20 transition duration-1000"></div>
+                <h2 class="font-tajawal font-black text-2xl sm:text-3xl bg-gradient-to-r from-amber-300 via-white to-amber-300 bg-clip-text text-transparent drop-shadow flex items-center justify-center gap-3">
+                    <span>✨ ذكرى سنوية معكم 🎉</span>
+                </h2>
+                <p class="text-xs sm:text-sm text-amber-100/90 font-medium mt-2 font-cairo tracking-wide">
+                    نحتفل معكم بمرور عام من الثقة، السرعة، والتوفير الحقيقي! شكراً لكونكم جزءاً من نجاحنا ❤️
+                </p>
             </div>
         </div>
 
