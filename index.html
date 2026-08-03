@@ -2,14 +2,14 @@
 <html lang="ar" dir="rtl">
 <head>
     <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-G4HBEF288B"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-G4HBEF288B"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
 
-  gtag('config', 'G-G4HBEF288B');
-</script>
+      gtag('config', 'G-G4HBEF288B');
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>كليك شحن - باقات اتصالات مصر بأقوى توفير</title>
@@ -21,7 +21,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- مكتبة الاحتفالات وضرب الصواريخ والورق المتطاير (Confetti) -->
+    <!-- مكتبة الاحتفالات والورق المتطاير (Confetti) -->
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
     
     <script>
@@ -36,13 +36,13 @@
                         etisalat: {
                             50: '#f2f9f3',
                             100: '#e1f0e4',
-                            500: '#0c5c24', // الأخضر المريح والأساسي
+                            500: '#0c5c24',
                             600: '#09471b',
                             700: '#073614',
                             900: '#031709',
                         },
                         clickred: {
-                            500: '#E11D48', // أحمر لوجو كليك شحن المتألق
+                            500: '#E11D48',
                             600: '#BE123C',
                         }
                     }
@@ -79,30 +79,19 @@
         
         <!-- قسم الهوية واللوجو المدمج -->
         <div class="text-center mb-8 flex flex-col items-center">
-            <!-- اللوجو الأساسي الأنيق والنابض بروح العلامة التجارية الحمراء -->
+            <!-- اللوجو الأساسي الأنيق -->
             <div class="bg-gradient-to-r from-red-700 to-red-600 p-6 rounded-3xl shadow-2xl mb-4 border border-white/20 relative group hover:scale-105 transition-all duration-300">
                 <div class="absolute -inset-1 bg-red-500 rounded-3xl blur opacity-25 group-hover:opacity-50 transition duration-300"></div>
                 <h1 class="font-tajawal font-black text-3xl sm:text-4xl text-white tracking-wider drop-shadow-md">كليك شحن</h1>
                 <p class="text-xs sm:text-sm text-red-100 font-medium tracking-widest mt-1 font-cairo">جدد باقتك بكليك</p>
             </div>
             
-            <!-- عبارة Hook جذابة للتسويق والتشويق -->
+            <!-- عبارة Hook جذابة للتسويق -->
             <div class="bg-emerald-500/10 border border-emerald-500/20 px-6 py-3 rounded-2xl max-w-lg mt-2 backdrop-blur-sm">
                 <p class="text-sm sm:text-base text-emerald-400 font-bold font-cairo">
                     ⚡ وفر أكتر من نص تمن باقتك وجدد بضغطة واحدة من موبايلك!
                 </p>
                 <p class="text-xs text-emerald-500/80 mt-1 font-cairo">باقات اتصالات مصر الأصلية بأقوى توفير وسرعة تفعيل</p>
-            </div>
-
-            <!-- بنر الذكرى السنوية الفخم والعريض في منتصف واجهة العرض -->
-            <div class="w-full max-w-2xl bg-gradient-to-r from-amber-500/15 via-emerald-600/20 to-amber-500/15 border border-amber-500/30 rounded-3xl py-6 px-8 text-center backdrop-blur-md mt-6 shadow-2xl relative overflow-hidden group animate-in fade-in duration-700">
-                <div class="absolute -inset-1 bg-gradient-to-r from-amber-500 to-emerald-500 rounded-3xl blur opacity-10 group-hover:opacity-20 transition duration-1000"></div>
-                <h2 class="font-tajawal font-black text-2xl sm:text-3xl bg-gradient-to-r from-amber-300 via-white to-amber-300 bg-clip-text text-transparent drop-shadow flex items-center justify-center gap-3">
-                    <span>✨ ذكرى سنوية معكم 🎉</span>
-                </h2>
-                <p class="text-xs sm:text-sm text-amber-100/90 font-medium mt-2 font-cairo tracking-wide">
-                    نحتفل معكم بمرور عام من الثقة، السرعة، والتوفير الحقيقي! شكراً لكونكم جزءاً من نجاحنا ❤️
-                </p>
             </div>
         </div>
 
@@ -477,18 +466,16 @@
     <script>
         // دالة تشغيل احتفال العيد ميلاد وتطاير الكرانيش والورق الملون مع تأثير الصوت فور فتح المنصة
         window.addEventListener('DOMContentLoaded', () => {
-            // 1. تجهيز وتحميل ملف صوت مفرقعات الاحتفال (Party Horn) المبهج
+            // 1. تجهيز وتحميل ملف صوت مفرقعات الاحتفال المبهج
             const partySound = new Audio('https://assets.mixkit.co/active_storage/sfx/2019/2019-48.wav'); 
-            partySound.volume = 0.4; // مستوى الصوت متناسق ومريح لأذن العميل
+            partySound.volume = 0.4;
 
             let isAudioPlayed = false;
 
-            // دالة فرعية لتشغيل الصوت عند أول تفاعل للمستخدم إذا منعه المتصفح بالبداية
             const triggerPartySound = () => {
                 if (!isAudioPlayed) {
                     partySound.play().then(() => {
                         isAudioPlayed = true;
-                        // حذف المستمعين فور نجاح الصوت لتوفير موارد المتصفح
                         window.removeEventListener('click', triggerPartySound);
                         window.removeEventListener('touchstart', triggerPartySound);
                     }).catch(error => {
@@ -497,10 +484,8 @@
                 }
             };
 
-            // محاولة التشغيل الفوري
             triggerPartySound();
 
-            // إذا منع المتصفح الأوتوبلاي التلقائي، سيتم تشغيل الصوت فوراً مع أول لمسة أو ضغطة للعميل على الشاشة
             if (!isAudioPlayed) {
                 window.addEventListener('click', triggerPartySound);
                 window.addEventListener('touchstart', triggerPartySound);
@@ -510,16 +495,14 @@
             const end = Date.now() + (4 * 1000); 
 
             (function frame() {
-                // إطلاق من الجانب الأيسر
                 confetti({
                     particleCount: 3,
                     angle: 60,
                     spread: 55,
                     origin: { x: 0, y: 0.8 },
-                    colors: ['#0c5c24', '#E11D48', '#fbbf24', '#ffffff'] // أخضر اتصالات وأحمر كليك شحن وذهبي وأبيض
+                    colors: ['#0c5c24', '#E11D48', '#fbbf24', '#ffffff']
                 });
                 
-                // إطلاق من الجانب الأيمن
                 confetti({
                     particleCount: 3,
                     angle: 120,
@@ -534,13 +517,11 @@
             }());
         });
 
-        // تخزين بيانات الطلب المختار حالياً
         let currentOrder = {
             packageName: "",
             packagePrice: ""
         };
 
-        // تبديل التبويبات لعرض باقات حكاية أو الإضافية
         function switchTab(tabId) {
             const tabHekayah = document.getElementById('tabContent-hekayah');
             const tabAddons = document.getElementById('tabContent-addons');
@@ -563,7 +544,6 @@
             }
         }
 
-        // فتح نافذة اختيار المسؤول عن التفعيل وتجهيز الروابط المباشرة فوراً
         function openOrderModal(packageName, price) {
             currentOrder.packageName = packageName;
             currentOrder.packagePrice = price;
@@ -600,14 +580,12 @@
             modal.classList.add('flex');
         }
 
-        // إغلاق نافذة طلب التفعيل
         function closeOrderModal() {
             const modal = document.getElementById('orderModal');
             modal.classList.add('hidden');
             modal.classList.remove('flex');
         }
 
-        // ميزة نسخ محتوى الطلب يدوياً
         function copyOrderToClipboard() {
             const textToCopy = document.getElementById('btnCopyFallback').getAttribute('data-text');
             
@@ -630,7 +608,6 @@
             document.body.removeChild(tempTextArea);
         }
 
-        // نظام التنبيهات المخصص
         function showToast(message, type = 'info') {
             const container = document.getElementById('toastContainer');
             
