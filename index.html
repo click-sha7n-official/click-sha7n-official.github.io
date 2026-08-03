@@ -21,7 +21,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- مكتبة الاحتفالات والورق المتطاير (Confetti) -->
+    <!-- مكتبة الاحتفالات وضرب الصواريخ والورق المتطاير (Confetti) المعتمدة عالمياً -->
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
     
     <script>
@@ -36,13 +36,13 @@
                         etisalat: {
                             50: '#f2f9f3',
                             100: '#e1f0e4',
-                            500: '#0c5c24',
+                            500: '#0c5c24', // الأخضر المريح والأساسي
                             600: '#09471b',
                             700: '#073614',
                             900: '#031709',
                         },
                         clickred: {
-                            500: '#E11D48',
+                            500: '#E11D48', // أحمر لوجو كليك شحن المتألق
                             600: '#BE123C',
                         }
                     }
@@ -77,16 +77,15 @@
     <!-- محتوى الصفحة الرئيسي -->
     <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-8">
         
-        <!-- قسم الهوية واللوجو المدمج -->
         <div class="text-center mb-8 flex flex-col items-center">
-            <!-- اللوجو الأساسي الأنيق -->
+            <!-- اللوجو الأساسي الأنيق والنابض بروح العلامة التجارية الحمراء -->
             <div class="bg-gradient-to-r from-red-700 to-red-600 p-6 rounded-3xl shadow-2xl mb-4 border border-white/20 relative group hover:scale-105 transition-all duration-300">
                 <div class="absolute -inset-1 bg-red-500 rounded-3xl blur opacity-25 group-hover:opacity-50 transition duration-300"></div>
                 <h1 class="font-tajawal font-black text-3xl sm:text-4xl text-white tracking-wider drop-shadow-md">كليك شحن</h1>
                 <p class="text-xs sm:text-sm text-red-100 font-medium tracking-widest mt-1 font-cairo">جدد باقتك بكليك</p>
             </div>
             
-            <!-- عبارة Hook جذابة للتسويق -->
+            <!-- عبارة Hook جذابة للتسويق والتشويق -->
             <div class="bg-emerald-500/10 border border-emerald-500/20 px-6 py-3 rounded-2xl max-w-lg mt-2 backdrop-blur-sm">
                 <p class="text-sm sm:text-base text-emerald-400 font-bold font-cairo">
                     ⚡ وفر أكتر من نص تمن باقتك وجدد بضغطة واحدة من موبايلك!
@@ -95,7 +94,6 @@
             </div>
         </div>
 
-        <!-- التبويبات للتنقل بين أنواع الباقات -->
         <div class="flex justify-center gap-2 mb-8 bg-black/30 p-1.5 rounded-2xl max-w-md mx-auto border border-white/5">
             <button onclick="switchTab('hekayah')" id="tabBtn-hekayah" class="flex-1 py-3 text-sm font-bold rounded-xl transition-all duration-300 bg-emerald-500 text-white shadow-lg shadow-emerald-950/50 font-cairo font-black">
                 باقات حكاية <span class="block text-[10px] opacity-80">(نت ومكالمات)</span>
@@ -105,7 +103,6 @@
             </button>
         </div>
 
-        <!-- محتوى باقات حكاية نت ومكالمات -->
         <div id="tabContent-hekayah" class="space-y-4">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 
@@ -265,7 +262,6 @@
             </div>
         </div>
 
-        <!-- محتوى الباقات الإضافية -->
         <div id="tabContent-addons" class="hidden space-y-4">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 
@@ -383,7 +379,7 @@
         <p class="text-[10px] text-gray-500 mt-1 font-cairo">بوابتك لتوفير رصيدك وباقاتك بأعلى سرعة وأرخص أسعار في مصر</p>
     </footer>
 
-    <!-- النافذة المنبثقة لاختيار التفعيل والتواصل (Modal) -->
+    <!-- النافذة المنبثقة لاختيار التفعيل والتواصل (Modal) المحدثة برقم واحد فقط وشعار كليك شحن -->
     <div id="orderModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center p-4 z-50 transition-all duration-300">
         <div class="bg-gradient-to-b from-[#082a14] to-[#031709] border border-white/10 rounded-3xl max-w-md w-full p-6 shadow-2xl relative animate-in fade-in zoom-in duration-300">
             
@@ -402,50 +398,30 @@
                 <p class="text-xs text-gray-300 font-cairo">بقيمة: <span id="selectedPackagePrice" class="font-bold text-emerald-400 text-sm font-tajawal"></span> جنيه مصري</p>
             </div>
 
-            <!-- معلومات التواصل واختيار المسؤول -->
+            <!-- خيار التواصل الموحد ببروفايل كليك شحن والرقم المباشر -->
             <div class="space-y-4">
-                <p class="text-xs text-center text-gray-400 font-bold mb-2 font-cairo">اختر أحد مسؤولي التفعيل الفوري لإتمام طلبك عبر الواتساب:</p>
+                <p class="text-xs text-center text-gray-400 font-bold mb-2 font-cairo">اضغط للتواصل المباشر مع مسؤول التفعيل الفوري عبر الواتساب:</p>
                 
-                <!-- مصطفى إمام -->
-                <a id="repLinkMostafa" href="#" target="_top" class="w-full flex items-center justify-between p-4 bg-white/5 hover:bg-emerald-500/10 border border-white/10 hover:border-emerald-500/40 rounded-2xl transition-all duration-300 text-right group text-white block">
+                <!-- زر تواصل كليك شحن الموحد -->
+                <a id="repLinkClickSha7n" href="#" target="_top" class="w-full flex items-center justify-between p-4 bg-white/5 hover:bg-emerald-500/10 border border-white/10 hover:border-emerald-500/40 rounded-2xl transition-all duration-300 text-right group text-white block">
                     <div class="flex items-center gap-3">
-                        <div class="relative h-12 w-12 rounded-full overflow-hidden border border-white/10 bg-emerald-900 flex items-center justify-center">
-                            <span class="absolute text-xs font-bold text-emerald-300 font-cairo">م إ</span>
-                            <img src="https://i.ibb.co/6cXf7Zvh/IMG-20241108-180857-243.jpg" alt="مصطفى إمام" class="hidden h-full w-full object-cover relative z-10" onload="this.classList.remove('hidden')">
+                        <!-- بروفايل لوجو كليك شحن بالخلفية الحمراء المتدرجة -->
+                        <div class="relative h-12 w-12 rounded-full overflow-hidden border border-red-500/50 bg-gradient-to-br from-red-600 to-black flex flex-col items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-300">
+                            <span class="font-tajawal font-black text-[11px] text-white leading-none tracking-tighter">كليك</span>
+                            <span class="font-tajawal font-bold text-[9px] text-red-200 leading-none tracking-tighter mt-0.5">شحن</span>
                         </div>
                         <div>
-                            <h4 class="font-bold text-sm text-white group-hover:text-emerald-400 transition-colors duration-300 font-cairo">أ/ مصطفى إمام</h4>
+                            <h4 class="font-bold text-sm text-white group-hover:text-emerald-400 transition-colors duration-300 font-cairo">مسؤول التفعيل (كليك شحن)</h4>
                             <p class="text-[10px] text-emerald-400 flex items-center gap-1 font-cairo">
                                 <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 inline-block animate-pulse"></span>
-                                <span>متاح للتفعيل الفوري</span>
+                                <span>متاح للتفعيل الفوري (01012438189)</span>
                             </p>
                         </div>
                     </div>
-                    <div class="bg-emerald-500/20 group-hover:bg-emerald-500 text-emerald-400 group-hover:text-black h-8 w-8 rounded-full flex items-center justify-center transition-all duration-300">
-                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <div class="bg-emerald-500/20 group-hover:bg-emerald-500 text-emerald-400 group-hover:text-black h-9 w-9 rounded-full flex items-center justify-center transition-all duration-300">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
                     </div>
                 </a>
-
-                <!-- محمد خلف -->
-                <a id="repLinkMohamed" href="#" target="_top" class="w-full flex items-center justify-between p-4 bg-white/5 hover:bg-emerald-500/10 border border-white/10 hover:border-emerald-500/40 rounded-2xl transition-all duration-300 text-right group text-white block">
-                    <div class="flex items-center gap-3">
-                        <div class="relative h-12 w-12 rounded-full overflow-hidden border border-white/10 bg-emerald-900 flex items-center justify-center">
-                            <span class="absolute text-xs font-bold text-emerald-300 font-cairo">م خ</span>
-                            <img src="https://i.ibb.co/4Rmcv1pR/IMG-20260606-WA0070.jpg" alt="محمد خلف" class="hidden h-full w-full object-cover relative z-10" onload="this.classList.remove('hidden')">
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-sm text-white group-hover:text-emerald-400 transition-colors duration-300 font-cairo">أ/ محمد خلف</h4>
-                            <p class="text-[10px] text-emerald-400 flex items-center gap-1 font-cairo">
-                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 inline-block animate-pulse"></span>
-                                <span>متاح للتفعيل الفوري</span>
-                            </p>
-                        </div>
-                    </div>
-                    <div class="bg-emerald-500/20 group-hover:bg-emerald-500 text-emerald-400 group-hover:text-black h-8 w-8 rounded-full flex items-center justify-center transition-all duration-300">
-                        <i class="fa-brands fa-whatsapp text-lg"></i>
-                    </div>
-                </a>
-
             </div>
 
             <!-- زر النسخ الاحتياطي السحري -->
@@ -456,7 +432,7 @@
                 </button>
             </div>
 
-            <p class="text-[10px] text-gray-500 text-center mt-4 font-cairo">اضغط على أحد ممثلي الخدمة بالأعلى، وسيفتح تطبيق الواتساب مباشرة للتفعيل الفوري كليك!</p>
+            <p class="text-[10px] text-gray-500 text-center mt-4 font-cairo">اضغط على زر التواصل بالأعلى وسيفتح تطبيق الواتساب مباشرة للتفعيل الفوري كليك!</p>
         </div>
     </div>
 
@@ -466,7 +442,6 @@
     <script>
         // دالة تشغيل احتفال العيد ميلاد وتطاير الكرانيش والورق الملون مع تأثير الصوت فور فتح المنصة
         window.addEventListener('DOMContentLoaded', () => {
-            // 1. تجهيز وتحميل ملف صوت مفرقعات الاحتفال المبهج
             const partySound = new Audio('https://assets.mixkit.co/active_storage/sfx/2019/2019-48.wav'); 
             partySound.volume = 0.4;
 
@@ -491,7 +466,6 @@
                 window.addEventListener('touchstart', triggerPartySound);
             }
 
-            // 2. إطلاق صواريخ الاحتفال والورق المتطاير (Confetti) لمدة 4 ثوانٍ كاملة
             const end = Date.now() + (4 * 1000); 
 
             (function frame() {
@@ -551,29 +525,20 @@
             document.getElementById('selectedPackageName').innerText = packageName;
             document.getElementById('selectedPackagePrice').innerText = price;
 
-            const msgMostafa = `أهلاً يا أستاذ مصطفى إمام، أريد تفعيل باقة اتصالات المخفضة من منصة كليك شحن كالتالي:\n📦 الباقة: ${packageName}\n💰 السعر: ${price} جنيه مصري كاش.\n\nمن فضلك قم بتأكيد البيانات والتفعيل على رقمي الفوري!`;
-            const msgMohamed = `أهلاً يا أستاذ محمد خلف، أريد تفعيل باقة اتصالات المخفضة من منصة كليك شحن كالتالي:\n📦 الباقة: ${packageName}\n💰 السعر: ${price} جنيه مصري كاش.\n\nمن فضلك قم بتأكيد البيانات والتفعيل على رقمي الفوري!`;
+            // الرسالة المجهزة للواتساب على الرقم المباشر
+            const msg = `أهلاً بك في كليك شحن، أريد تفعيل باقة اتصالات المخفضة كالتالي:\n📦 الباقة: ${packageName}\n💰 السعر: ${price} جنيه مصري كاش.\n\nمن فضلك قم بتأكيد البيانات والتفعيل على رقمي الفوري!`;
 
-            const encodedMostafa = encodeURIComponent(msgMostafa);
-            const encodedMohamed = encodeURIComponent(msgMohamed);
+            const encodedMsg = encodeURIComponent(msg);
+            const linkWhatsApp = `https://api.whatsapp.com/send?phone=201012438189&text=${encodedMsg}`;
 
-            const linkMostafa = `https://api.whatsapp.com/send?phone=201019880429&text=${encodedMostafa}`;
-            const linkMohamed = `https://api.whatsapp.com/send?phone=201123204457&text=${encodedMohamed}`;
+            const repLink = document.getElementById('repLinkClickSha7n');
+            repLink.href = linkWhatsApp;
 
-            const repLinkMostafa = document.getElementById('repLinkMostafa');
-            const repLinkMohamed = document.getElementById('repLinkMohamed');
-
-            repLinkMostafa.href = linkMostafa;
-            repLinkMohamed.href = linkMohamed;
-
-            repLinkMostafa.onclick = function() {
-                showToast("جاري توجيهك إلى واتساب أ/ مصطفى إمام لتفعيل الباقة...", "success");
-            };
-            repLinkMohamed.onclick = function() {
-                showToast("جاري توجيهك إلى واتساب أ/ محمد خلف لتفعيل الباقة...", "success");
+            repLink.onclick = function() {
+                showToast("جاري توجيهك إلى واتساب كليك شحن لتفعيل الباقة...", "success");
             };
 
-            document.getElementById('btnCopyFallback').setAttribute('data-text', msgMostafa);
+            document.getElementById('btnCopyFallback').setAttribute('data-text', msg);
 
             const modal = document.getElementById('orderModal');
             modal.classList.remove('hidden');
