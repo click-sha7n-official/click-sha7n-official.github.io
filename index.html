@@ -379,7 +379,7 @@
         <p class="text-[10px] text-gray-500 mt-1 font-cairo">بوابتك لتوفير رصيدك وباقاتك بأعلى سرعة وأرخص أسعار في مصر</p>
     </footer>
 
-    <!-- النافذة المنبثقة لاختيار التفعيل والتواصل (Modal) المحدثة برقم واحد فقط وشعار كليك شحن -->
+    <!-- النافذة المنبثقة لاختيار التفعيل والتواصل (Modal) -->
     <div id="orderModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center p-4 z-50 transition-all duration-300">
         <div class="bg-gradient-to-b from-[#082a14] to-[#031709] border border-white/10 rounded-3xl max-w-md w-full p-6 shadow-2xl relative animate-in fade-in zoom-in duration-300">
             
@@ -412,10 +412,6 @@
                         </div>
                         <div>
                             <h4 class="font-bold text-sm text-white group-hover:text-emerald-400 transition-colors duration-300 font-cairo">مسؤول التفعيل (كليك شحن)</h4>
-                            <p class="text-[10px] text-emerald-400 flex items-center gap-1 font-cairo">
-                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 inline-block animate-pulse"></span>
-                                <span>متاح للتفعيل الفوري (01012438189)</span>
-                            </p>
                         </div>
                     </div>
                     <div class="bg-emerald-500/20 group-hover:bg-emerald-500 text-emerald-400 group-hover:text-black h-9 w-9 rounded-full flex items-center justify-center transition-all duration-300">
@@ -424,15 +420,7 @@
                 </a>
             </div>
 
-            <!-- زر النسخ الاحتياطي السحري -->
-            <div class="mt-4 pt-4 border-t border-white/5">
-                <button id="btnCopyFallback" onclick="copyOrderToClipboard()" data-text="" class="w-full bg-white/5 hover:bg-white/10 border border-white/10 text-gray-300 hover:text-white py-2.5 rounded-xl font-bold text-xs transition-all duration-200 flex items-center justify-center gap-2 font-cairo">
-                    <i class="fa-solid fa-copy text-emerald-400"></i>
-                    <span>نسخ نص رسالة الطلب يدوياً (كاحتياطي)</span>
-                </button>
-            </div>
-
-            <p class="text-[10px] text-gray-500 text-center mt-4 font-cairo">اضغط على زر التواصل بالأعلى وسيفتح تطبيق الواتساب مباشرة للتفعيل الفوري كليك!</p>
+            <p class="text-[10px] text-gray-500 text-center mt-6 font-cairo">اضغط على زر التواصل بالأعلى وسيفتح تطبيق الواتساب مباشرة للتفعيل الفوري كليك!</p>
         </div>
     </div>
 
@@ -538,8 +526,6 @@
                 showToast("جاري توجيهك إلى واتساب كليك شحن لتفعيل الباقة...", "success");
             };
 
-            document.getElementById('btnCopyFallback').setAttribute('data-text', msg);
-
             const modal = document.getElementById('orderModal');
             modal.classList.remove('hidden');
             modal.classList.add('flex');
@@ -549,28 +535,6 @@
             const modal = document.getElementById('orderModal');
             modal.classList.add('hidden');
             modal.classList.remove('flex');
-        }
-
-        function copyOrderToClipboard() {
-            const textToCopy = document.getElementById('btnCopyFallback').getAttribute('data-text');
-            
-            const tempTextArea = document.createElement("textarea");
-            tempTextArea.value = textToCopy;
-            document.body.appendChild(tempTextArea);
-            tempTextArea.select();
-            
-            try {
-                const successful = document.execCommand('copy');
-                if (successful) {
-                    showToast("📋 تم نسخ رسالة الطلب بنجاح! يمكنك الآن لصقها يدوياً في محادثة الواتساب.", "success");
-                } else {
-                    showToast("حدث خطأ أثناء نسخ النص، يرجى تكرار المحاولة.", "error");
-                }
-            } catch (err) {
-                showToast("غير قادر على نسخ النص تلقائياً في هذا المتصفح.", "error");
-            }
-            
-            document.body.removeChild(tempTextArea);
         }
 
         function showToast(message, type = 'info') {
