@@ -75,12 +75,12 @@
 <body class="text-white min-h-screen flex flex-col justify-between selection:bg-clickred-500 selection:text-white">
 
     <!-- محتوى الصفحة الرئيسي -->
-    <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-8">
+    <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-8 relative z-10">
         
         <div class="text-center mb-8 flex flex-col items-center">
             <!-- اللوجو الأساسي الأنيق والنابض بروح العلامة التجارية الحمراء -->
             <div class="bg-gradient-to-r from-red-700 to-red-600 p-6 rounded-3xl shadow-2xl mb-4 border border-white/20 relative group hover:scale-105 transition-all duration-300">
-                <div class="absolute -inset-1 bg-red-500 rounded-3xl blur opacity-25 group-hover:opacity-50 transition duration-300"></div>
+                <div class="absolute -inset-1 bg-red-500 rounded-3xl blur opacity-25 group-hover:opacity-50 transition duration-300 pointer-events-none"></div>
                 <h1 class="font-tajawal font-black text-3xl sm:text-4xl text-white tracking-wider drop-shadow-md">كليك شحن</h1>
                 <p class="text-xs sm:text-sm text-red-100 font-medium tracking-widest mt-1 font-cairo">جدد باقتك بكليك</p>
             </div>
@@ -94,15 +94,17 @@
             </div>
         </div>
 
-        <div class="flex justify-center gap-2 mb-8 bg-black/30 p-1.5 rounded-2xl max-w-md mx-auto border border-white/5">
-            <button onclick="switchTab('hekayah')" id="tabBtn-hekayah" class="flex-1 py-3 text-sm font-bold rounded-xl transition-all duration-300 bg-emerald-500 text-white shadow-lg shadow-emerald-950/50 font-cairo font-black">
+        <!-- أزرار التبديل بين الأقسام -->
+        <div class="flex justify-center gap-2 mb-8 bg-black/40 p-1.5 rounded-2xl max-w-md mx-auto border border-white/10 relative z-30">
+            <button type="button" onclick="switchTab('hekayah')" id="tabBtn-hekayah" class="flex-1 py-3 text-sm font-bold rounded-xl transition-all duration-300 bg-emerald-500 text-white shadow-lg shadow-emerald-950/50 font-cairo font-black cursor-pointer">
                 باقات حكاية <span class="block text-[10px] opacity-80">(نت ومكالمات)</span>
             </button>
-            <button onclick="switchTab('addons')" id="tabBtn-addons" class="flex-1 py-3 text-sm font-bold rounded-xl transition-all duration-300 text-gray-400 hover:text-white font-cairo font-black">
+            <button type="button" onclick="switchTab('addons')" id="tabBtn-addons" class="flex-1 py-3 text-sm font-bold rounded-xl transition-all duration-300 text-gray-400 hover:text-white font-cairo font-black cursor-pointer">
                 الباقات الإضافية <span class="block text-[10px] opacity-80">(ميكسات مضافة)</span>
             </button>
         </div>
 
+        <!-- قسم باقات حكاية -->
         <div id="tabContent-hekayah" class="space-y-4">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 
@@ -124,7 +126,7 @@
                             <span class="text-gray-400 text-xs block font-cairo">السعر المطلوب</span>
                             <span class="text-xl font-bold text-gray-300 font-tajawal">70 ج</span>
                         </div>
-                        <button disabled class="bg-zinc-800 border border-white/10 text-gray-400 font-bold px-4 py-2.5 rounded-xl text-xs flex items-center gap-1.5 cursor-not-allowed font-cairo">
+                        <button type="button" disabled class="bg-zinc-800 border border-white/10 text-gray-400 font-bold px-4 py-2.5 rounded-xl text-xs flex items-center gap-1.5 cursor-not-allowed font-cairo">
                             <i class="fa-solid fa-lock text-rose-400"></i>
                             <span>غير متاح حالياً</span>
                         </button>
@@ -149,7 +151,7 @@
                             <span class="text-gray-400 text-xs block font-cairo">السعر المطلوب</span>
                             <span class="text-xl font-bold text-gray-300 font-tajawal">85 ج</span>
                         </div>
-                        <button disabled class="bg-zinc-800 border border-white/10 text-gray-400 font-bold px-4 py-2.5 rounded-xl text-xs flex items-center gap-1.5 cursor-not-allowed font-cairo">
+                        <button type="button" disabled class="bg-zinc-800 border border-white/10 text-gray-400 font-bold px-4 py-2.5 rounded-xl text-xs flex items-center gap-1.5 cursor-not-allowed font-cairo">
                             <i class="fa-solid fa-lock text-rose-400"></i>
                             <span>غير متاح حالياً</span>
                         </button>
@@ -174,7 +176,7 @@
                             <span class="text-gray-400 text-xs block font-cairo">السعر المطلوب</span>
                             <span class="text-xl font-bold text-gray-300 font-tajawal">115 ج</span>
                         </div>
-                        <button disabled class="bg-zinc-800 border border-white/10 text-gray-400 font-bold px-4 py-2.5 rounded-xl text-xs flex items-center gap-1.5 cursor-not-allowed font-cairo">
+                        <button type="button" disabled class="bg-zinc-800 border border-white/10 text-gray-400 font-bold px-4 py-2.5 rounded-xl text-xs flex items-center gap-1.5 cursor-not-allowed font-cairo">
                             <i class="fa-solid fa-lock text-rose-400"></i>
                             <span>غير متاح حالياً</span>
                         </button>
@@ -199,7 +201,7 @@
                             <span class="text-gray-400 text-xs block font-cairo">السعر المطلوب</span>
                             <span class="text-xl font-bold text-gray-300 font-tajawal">150 ج</span>
                         </div>
-                        <button disabled class="bg-zinc-800 border border-white/10 text-gray-400 font-bold px-4 py-2.5 rounded-xl text-xs flex items-center gap-1.5 cursor-not-allowed font-cairo">
+                        <button type="button" disabled class="bg-zinc-800 border border-white/10 text-gray-400 font-bold px-4 py-2.5 rounded-xl text-xs flex items-center gap-1.5 cursor-not-allowed font-cairo">
                             <i class="fa-solid fa-lock text-rose-400"></i>
                             <span>غير متاح حالياً</span>
                         </button>
@@ -211,130 +213,3 @@
                     <div class="flex justify-between items-center mb-3">
                         <span class="text-gray-400 text-xs font-cairo">حكاية نت ومكالمات</span>
                         <div class="text-emerald-400 text-xs font-bold bg-emerald-950/80 px-2 py-1 rounded-lg font-cairo">متاحة للتفعيل ⚡</div>
-                    </div>
-                    <div class="flex items-baseline gap-2 mb-4">
-                        <h3 class="text-2xl font-black text-white font-tajawal">9350 <span class="text-emerald-400 text-sm font-cairo">ميكس</span></h3>
-                        <span class="text-gray-400 text-xs font-cairo">+ 9350 ميكس هدية</span>
-                    </div>
-                    <div class="flex justify-between items-center border-t border-white/5 pt-4">
-                        <div>
-                            <span class="text-gray-400 text-xs block font-cairo">السعر المطلوب</span>
-                            <span class="text-xl font-bold text-emerald-400 font-tajawal">250 ج</span>
-                        </div>
-                        <button onclick="openOrderModal('حكاية 9350+9350 هدية', '250')" class="bg-clickred-500 hover:bg-clickred-600 text-white font-bold px-5 py-2.5 rounded-xl transition-all duration-300 text-sm flex items-center gap-1.5 glow-button font-cairo">
-                            <span>اطلب الآن</span>
-                            <i class="fa-solid fa-chevron-left text-xs"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- باقة 15400 (متاحة - أكبر باقة) -->
-                <div class="bg-gradient-to-br from-emerald-950/40 to-white/5 border border-emerald-500/30 rounded-2xl p-5 hover:border-emerald-500/50 transition-all duration-300 relative overflow-hidden group">
-                    <div class="absolute top-0 left-0 bg-red-600 text-white font-black text-xs px-3 py-1 rounded-br-xl animate-pulse font-cairo">أقصى توفير 🚀</div>
-                    <div class="flex justify-between items-center mb-3 mt-2">
-                        <span class="text-gray-400 text-xs font-cairo">حكاية نت ومكالمات</span>
-                        <span class="text-red-400 text-xs font-bold bg-red-950/50 px-2.5 py-1 rounded-lg font-cairo">الباقة العملاقة</span>
-                    </div>
-                    <div class="flex items-baseline gap-2 mb-4">
-                        <h3 class="text-2xl font-black text-white font-tajawal">15400 <span class="text-emerald-400 text-sm font-cairo">ميكس</span></h3>
-                        <span class="text-gray-400 text-xs font-cairo">+ 15400 ميكس هدية</span>
-                    </div>
-                    <div class="flex justify-between items-center border-t border-white/5 pt-4">
-                        <div>
-                            <span class="text-gray-400 text-xs block font-cairo">السعر المطلوب</span>
-                            <span class="text-xl font-bold text-emerald-400 font-tajawal">350 ج</span>
-                        </div>
-                        <button onclick="openOrderModal('حكاية 15400+15400 هدية', '350')" class="bg-clickred-500 hover:bg-clickred-600 text-white font-bold px-5 py-2.5 rounded-xl transition-all duration-300 text-sm flex items-center gap-1.5 glow-button font-cairo">
-                            <span>اطلب الآن</span>
-                            <i class="fa-solid fa-chevron-left text-xs"></i>
-                        </button>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- ملاحظات باقات حكاية -->
-            <div class="bg-black/40 border border-white/5 rounded-2xl p-5 space-y-3 mt-6">
-                <h4 class="font-bold text-sm text-emerald-400 flex items-center gap-2 font-cairo">
-                    <i class="fa-solid fa-circle-info"></i>
-                    <span>ملاحظات هامة حول باقات حكاية:</span>
-                </h4>
-                <ul class="text-xs text-gray-300 space-y-2 font-cairo">
-                    <li class="flex items-start gap-2">
-                        <i class="fa-solid fa-circle-check text-emerald-500 mt-1"></i>
-                        <span><strong>الأسعار فلوس كاش:</strong> الدفع بيكون فلوس كاش أو فودافون كاش أو إيداع، مش رصيد على الخط.</span>
-                    </li>
-                    <li class="flex items-start gap-2">
-                        <i class="fa-solid fa-clock text-emerald-500 mt-1"></i>
-                        <span><strong>صلاحية الهدية:</strong> الهدية الإضافية مدتها أسبوع كامل من تاريخ التفعيل.</span>
-                    </li>
-                    <li class="flex items-start gap-2">
-                        <i class="fa-solid fa-calendar-days text-emerald-500 mt-1"></i>
-                        <span><strong>صلاحية الباقة الأساسية:</strong> الميكسات الأساسية مستمرة وشغالة معاك لآخر الشهر وتجدد كالمعتاد.</span>
-                    </li>
-                </ul>
-            </div>
-        </div>
-
-        <div id="tabContent-addons" class="hidden space-y-4">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                
-                <!-- إضافية 15400 -->
-                <div class="bg-gradient-to-br from-white/10 to-white/5 border border-white/10 rounded-2xl p-5 hover:border-emerald-500/50 transition-all duration-300 relative overflow-hidden group">
-                    <div class="flex justify-between items-center mb-3">
-                        <span class="text-gray-400 text-xs font-cairo">باقة إضافية فورية</span>
-                        <div class="text-red-400 text-xs font-bold bg-red-950/80 px-2 py-1 rounded-lg font-cairo">أعلى كمية 🔥</div>
-                    </div>
-                    <div class="flex items-baseline gap-2 mb-4">
-                        <h3 class="text-2xl font-black text-white font-tajawal">15400 <span class="text-emerald-400 text-sm font-cairo">ميكس</span></h3>
-                    </div>
-                    <div class="flex justify-between items-center border-t border-white/5 pt-4">
-                        <div>
-                            <span class="text-gray-400 text-xs block font-cairo">السعر المطلوب</span>
-                            <span class="text-xl font-bold text-emerald-400 font-tajawal">250 ج</span>
-                        </div>
-                        <button onclick="openOrderModal('إضافية 15400 ميكس', '250')" class="bg-clickred-500 hover:bg-clickred-600 text-white font-bold px-5 py-2.5 rounded-xl transition-all duration-300 text-sm flex items-center gap-1.5 glow-button font-cairo">
-                            <span>اطلب الآن</span>
-                            <i class="fa-solid fa-chevron-left text-xs"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- إضافية 10000 -->
-                <div class="bg-gradient-to-br from-white/10 to-white/5 border border-white/10 rounded-2xl p-5 hover:border-emerald-500/50 transition-all duration-300 relative overflow-hidden group">
-                    <div class="flex justify-between items-center mb-3">
-                        <span class="text-gray-400 text-xs font-cairo">باقة إضافية فورية</span>
-                    </div>
-                    <div class="flex items-baseline gap-2 mb-4">
-                        <h3 class="text-2xl font-black text-white font-tajawal">10000 <span class="text-emerald-400 text-sm font-cairo">ميكس</span></h3>
-                    </div>
-                    <div class="flex justify-between items-center border-t border-white/5 pt-4">
-                        <div>
-                            <span class="text-gray-400 text-xs block font-cairo">السعر المطلوب</span>
-                            <span class="text-xl font-bold text-emerald-400 font-tajawal">160 ج</span>
-                        </div>
-                        <button onclick="openOrderModal('إضافية 10000 ميكس', '160')" class="bg-clickred-500 hover:bg-clickred-600 text-white font-bold px-5 py-2.5 rounded-xl transition-all duration-300 text-sm flex items-center gap-1.5 glow-button font-cairo">
-                            <span>اطلب الآن</span>
-                            <i class="fa-solid fa-chevron-left text-xs"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- إضافية 7700 -->
-                <div class="bg-gradient-to-br from-white/10 to-white/5 border border-white/10 rounded-2xl p-5 hover:border-emerald-500/50 transition-all duration-300 relative overflow-hidden group">
-                    <div class="flex justify-between items-center mb-3">
-                        <span class="text-gray-400 text-xs font-cairo">باقة إضافية فورية</span>
-                    </div>
-                    <div class="flex items-baseline gap-2 mb-4">
-                        <h3 class="text-2xl font-black text-white font-tajawal">7700 <span class="text-emerald-400 text-sm font-cairo">ميكس</span></h3>
-                    </div>
-                    <div class="flex justify-between items-center border-t border-white/5 pt-4">
-                        <div>
-                            <span class="text-gray-400 text-xs block font-cairo">السعر المطلوب</span>
-                            <span class="text-xl font-bold text-emerald-400 font-tajawal">125 ج</span>
-                        </div>
-                        <button onclick="openOrderModal('إضافية 7700 ميكس', '125')" class="bg-clickred-500 hover:bg-clickred-600 text-white font-bold px-5 py-2.5 rounded-xl transition-all duration-300 text-sm flex items-center gap-1.5 glow-button font-cairo">
-                            <span>اطلب الآن</span>
-                            <i class="fa-solid fa-chevron-left text-xs"></i>
-                        </button>
-                    </div>
